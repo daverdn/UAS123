@@ -1,0 +1,5 @@
+streamlit
+joblib==1.1.0  # Gunakan versi yang sesuai
+scikit-learn==0.24.2  # Versi yang Anda gunakan di lokal
+pandas
+numpy
